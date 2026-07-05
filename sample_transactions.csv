@@ -1,0 +1,108 @@
+date,merchant,amount,category
+2025-01-01,Employer Payroll,2200.0,Income
+2025-01-02,Rent Payment,-900.0,Housing
+2025-01-03,Electric Company,-43.61,Utilities
+2025-01-03,Phone Plan Co,-25.0,Utilities
+2025-01-04,Starbucks,-30.92,Dining
+2025-01-05,PlanetFitness Gym,-30.0,Subscription
+2025-01-05,Zara,-58.99,Shopping
+2025-01-06,Netflix,-13.99,Entertainment
+2025-01-06,Spotify,-9.99,Entertainment
+2025-01-07,Local Cafe,-17.07,Dining
+2025-01-08,H&M,-47.85,Shopping
+2025-01-08,Whole Foods,-68.72,Groceries
+2025-01-09,H&M,-61.54,Shopping
+2025-01-15,Mercadona,-43.07,Groceries
+2025-01-22,Mercadona,-42.9,Groceries
+2025-02-01,Employer Payroll,2200.0,Income
+2025-02-02,Rent Payment,-900.0,Housing
+2025-02-03,Electric Company,-41.53,Utilities
+2025-02-03,Phone Plan Co,-25.0,Utilities
+2025-02-04,Uber,-17.82,Transport
+2025-02-05,PlanetFitness Gym,-30.0,Subscription
+2025-02-05,Zara,-78.25,Shopping
+2025-02-06,Netflix,-13.99,Entertainment
+2025-02-06,Spotify,-9.99,Entertainment
+2025-02-06,Restaurant XYZ,-34.06,Dining
+2025-02-07,Uber,-38.51,Transport
+2025-02-08,Zara,-17.98,Shopping
+2025-02-08,Whole Foods,-58.27,Groceries
+2025-02-09,Starbucks,-79.04,Dining
+2025-02-15,Whole Foods,-56.02,Groceries
+2025-02-22,Whole Foods,-44.9,Groceries
+2025-03-01,Employer Payroll,2200.0,Income
+2025-03-02,Rent Payment,-900.0,Housing
+2025-03-03,Electric Company,-46.21,Utilities
+2025-03-03,Phone Plan Co,-25.0,Utilities
+2025-03-05,PlanetFitness Gym,-30.0,Subscription
+2025-03-05,Restaurant XYZ,-29.27,Dining
+2025-03-06,Netflix,-13.99,Entertainment
+2025-03-06,Spotify,-9.99,Entertainment
+2025-03-06,Uber,-65.44,Transport
+2025-03-07,Zara,-67.33,Shopping
+2025-03-08,Zara,-28.71,Shopping
+2025-03-08,Mercadona,-62.41,Groceries
+2025-03-10,Tax Refund,650.0,Income
+2025-03-12,Local Cafe,-50.0,Dining
+2025-03-13,Zara,-56.81,Shopping
+2025-03-14,Amazon,-86.44,Shopping
+2025-03-15,Mercadona,-66.93,Groceries
+2025-03-15,Local Cafe,-105.55,Dining
+2025-03-16,Starbucks,-146.82,Dining
+2025-03-18,Amazon,-52.6,Shopping
+2025-03-22,Mercadona,-50.86,Groceries
+2025-04-01,Employer Payroll,2200.0,Income
+2025-04-02,Rent Payment,-900.0,Housing
+2025-04-03,Electric Company,-42.49,Utilities
+2025-04-03,Phone Plan Co,-25.0,Utilities
+2025-04-05,PlanetFitness Gym,-30.0,Subscription
+2025-04-05,Starbucks,-43.26,Dining
+2025-04-06,Netflix,-13.99,Entertainment
+2025-04-06,Spotify,-9.99,Entertainment
+2025-04-06,Amazon,-71.93,Shopping
+2025-04-07,Restaurant XYZ,-64.53,Dining
+2025-04-08,Zara,-71.58,Shopping
+2025-04-08,Whole Foods,-61.96,Groceries
+2025-04-09,Amazon,-48.0,Shopping
+2025-04-10,Starbucks,-64.56,Dining
+2025-04-15,Whole Foods,-69.34,Groceries
+2025-04-22,Whole Foods,-43.85,Groceries
+2025-04-23,Starbucks,-19.77,Dining
+2025-04-24,Starbucks,-27.57,Dining
+2025-04-27,Restaurant XYZ,-28.94,Dining
+2025-05-01,Employer Payroll,2200.0,Income
+2025-05-02,Rent Payment,-900.0,Housing
+2025-05-03,Electric Company,-45.25,Utilities
+2025-05-03,Phone Plan Co,-25.0,Utilities
+2025-05-04,Starbucks,-49.3,Dining
+2025-05-05,PlanetFitness Gym,-35.0,Subscription
+2025-05-05,H&M,-75.38,Shopping
+2025-05-06,Netflix,-13.99,Entertainment
+2025-05-06,Spotify,-9.99,Entertainment
+2025-05-07,Amazon,-35.26,Shopping
+2025-05-08,Whole Foods,-61.7,Groceries
+2025-05-09,Local Cafe,-73.47,Dining
+2025-05-10,H&M,-29.61,Shopping
+2025-05-15,Mercadona,-47.29,Groceries
+2025-05-22,Mercadona,-64.22,Groceries
+2025-05-24,Amazon,-11.18,Shopping
+2025-05-25,Zara,-27.19,Shopping
+2025-05-26,H&M,-15.57,Shopping
+2025-06-01,Employer Payroll,2200.0,Income
+2025-06-02,Rent Payment,-900.0,Housing
+2025-06-03,Electric Company,-48.1,Utilities
+2025-06-03,Phone Plan Co,-25.0,Utilities
+2025-06-04,Local Cafe,-38.03,Dining
+2025-06-05,PlanetFitness Gym,-35.0,Subscription
+2025-06-05,Uber,-62.39,Transport
+2025-06-06,Netflix,-13.99,Entertainment
+2025-06-06,Spotify,-9.99,Entertainment
+2025-06-06,Amazon,-21.4,Shopping
+2025-06-07,Starbucks,-67.04,Dining
+2025-06-08,H&M,-27.36,Shopping
+2025-06-08,Mercadona,-54.44,Groceries
+2025-06-09,Local Cafe,-26.93,Dining
+2025-06-10,Uber,-75.01,Transport
+2025-06-15,Mercadona,-67.07,Groceries
+2025-06-22,Whole Foods,-51.37,Groceries
+2025-06-23,Restaurant XYZ,-26.72,Dining
